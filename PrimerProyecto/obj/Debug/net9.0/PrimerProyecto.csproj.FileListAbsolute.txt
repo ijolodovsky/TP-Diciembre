@@ -142,3 +142,15 @@ C:\Users\49701561\Nueva carpeta\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\ref
 C:\Users\49701561\Nueva carpeta\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.pdb
 C:\Users\49701561\Nueva carpeta\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.genruntimeconfig.cache
 C:\Users\49701561\Nueva carpeta\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\ref\PrimerProyecto.dll
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.csproj.AssemblyReference.cache
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.AssemblyInfoInputs.cache
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.AssemblyInfo.cs
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.csproj.CoreCompileInputs.cache
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.RazorAssemblyInfo.cache
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.RazorAssemblyInfo.cs
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.dll
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\refint\PrimerProyecto.dll
+C:\Users\leonardo.kristal\Desktop\TP-Diciembre\PrimerProyecto\obj\Debug\net9.0\PrimerProyecto.pdb

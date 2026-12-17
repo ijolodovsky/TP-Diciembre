@@ -1383,23 +1383,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\49701561\\.nuget\\packages\\": {},
+    "C:\\Users\\leonardo.kristal\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
+      "projectUniqueName": "C:\\Users\\leonardo.kristal\\Desktop\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
       "projectName": "PrimerProyecto",
-      "projectPath": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
-      "packagesPath": "C:\\Users\\49701561\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\49701561\\Nueva carpeta\\TP-Diciembre\\PrimerProyecto\\obj\\",
+      "projectPath": "C:\\Users\\leonardo.kristal\\Desktop\\TP-Diciembre\\PrimerProyecto\\PrimerProyecto.csproj",
+      "packagesPath": "C:\\Users\\leonardo.kristal\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\leonardo.kristal\\Desktop\\TP-Diciembre\\PrimerProyecto\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\49701561\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\leonardo.kristal\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

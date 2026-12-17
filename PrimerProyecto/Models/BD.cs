@@ -1,6 +1,8 @@
 using Microsoft.Data.SqlClient;
 using Dapper;
 
+namespace PrimerProyecto.Models;
+
 public class BD 
 {
 
