@@ -3,6 +3,14 @@
 
 Hoy seguimos trabajando sobre **tu proyecto**. No empezamos de cero: tomamos lo que hiciste, arreglamos algunas cosas que impedían que funcionara y te dejamos marcado qué falta para terminarlo.
 
+## Repositorio para trabajar
+
+Todos los cambios están en este repositorio. Clonalo y trabajá sobre él (**no** sobre tu repo original, porque ahí no están los cambios):
+
+**[https://github.com/ijolodovsky/TP-Diciembre](https://github.com/ijolodovsky/TP-Diciembre)**
+
+`git clone https://github.com/ijolodovsky/TP-Diciembre`
+
 ---
 
 ## 1. Qué le cambiamos a tu trabajo y por qué
@@ -43,11 +51,8 @@ En el código vas a encontrar comentarios `===== PARTE X =====` que te marcan d�
 
 **Antes de empezar:**
 
-1. Cloná este repositorio y trabajá sobre él (**no** sobre tu repo original, porque ahí no están los cambios):
-   **https://github.com/ijolodovsky/TP-Diciembre**
-   `git clone https://github.com/ijolodovsky/TP-Diciembre`
-2. Corré tu script SQL y después **script cambios profe.sql**.
-3. Ejecutá el proyecto y fijate que se vean las bicicletas.
+1. Corré tu script SQL y después **script cambios profe.sql**.
+2. Ejecutá el proyecto y fijate que se vean las bicicletas.
 
 ### Parte 1 — Formulario de alquiler (Views/Home/Index.cshtml)
 
