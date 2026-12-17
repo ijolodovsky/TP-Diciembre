@@ -31,7 +31,7 @@ public class HomeController : Controller
     {
         BD bd = new BD();
 
-        // ===== PARTE 2 =====
+        // ===== PARTE 2c =====
         // 1. Traer la bicicleta con bd.ObtenerBicicleta(Id)
         // 2. Si esta disponible: registrar el alquiler y marcarla como no disponible
         // 3. Si NO esta disponible: guardar un mensaje en ViewBag.mensaje,

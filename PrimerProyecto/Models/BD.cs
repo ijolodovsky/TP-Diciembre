@@ -6,12 +6,13 @@ public class BD
 
 private readonly string _connectionString =@"Server=localhost;Database=TpDiciembreprog;Integrated Security=True;TrustServerCertificate=True;";
 
+ // ===== PARTE 2a: esta consulta trae TODAS las bicicletas. Cambiala para que traiga solo las disponibles =====
  public List<Bicicleta> ObtenerBicicletas()
  {
    List<Bicicleta> bicicletas = new List<Bicicleta>();
    using (SqlConnection connection = new SqlConnection(_connectionString)) 
    {
-    string query = "SELECT * FROM Bicicleta WHERE Disponible = 1";
+    string query = "SELECT * FROM Bicicleta";
     bicicletas = connection.Query<Bicicleta>(query).ToList();
    }
    return bicicletas;
@@ -40,7 +41,7 @@ private readonly string _connectionString =@"Server=localhost;Database=TpDiciemb
    return bicicleta;
  }
 
- // ===== PARTE 2: escribir el metodo MarcarNoDisponible(int id) =====
+ // ===== PARTE 2b: escribir el metodo MarcarNoDisponible(int id) =====
  // Tiene que hacer un UPDATE que ponga Disponible = 0 en la bicicleta con ese Id.
 
 

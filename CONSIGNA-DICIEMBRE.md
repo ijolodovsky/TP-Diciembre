@@ -22,7 +22,6 @@ Agregamos un script nuevo, **script cambios profe.sql**, que tenés que correr *
 - **`AgregarAlquiler`:**
   - Le faltaba un `;` al final de `connection.Execute(...)`, así que el proyecto **no compilaba**.
   - El INSERT decía `INSERT INTO Alquileres`, pero tu tabla se llama `Alquiler`. Iba a fallar al guardar.
-- **`ObtenerBicicletas`:** le agregamos `WHERE Disponible = 1`. La consigna pide mostrar solo las bicicletas **disponibles**, y antes traías todas.
 - **Método nuevo `ObtenerBicicleta(int id)`:** trae una sola bicicleta por su Id. Lo vas a usar en la Parte 2.
 
 ### Controllers/HomeController.cs
@@ -65,12 +64,15 @@ Completá el `<form>`. Tiene que tener:
 
 ### Parte 2 — Verificar disponibilidad (BD.cs + HomeController)
 
-La consigna pide que, antes de guardar, se verifique que la bicicleta esté disponible y que, después de alquilarla, deje de estarlo.
+La consigna pide mostrar solo las bicicletas disponibles, verificar antes de guardar que la bicicleta esté disponible y, después de alquilarla, marcarla como no disponible.
 
-**a)** En `BD.cs`, escribí el método `public void MarcarNoDisponible(int id)`.
+**a)** Hoy tu método `ObtenerBicicletas` trae **todas** las bicicletas, estén disponibles o no. Cambialo para que traiga solo las disponibles.
+Pista: no hace falta tocar el C#, alcanza con **agregarle algo a la query**. Acordate de que `Disponible` ahora es `BIT`: 1 = disponible, 0 = no disponible.
+
+**b)** En `BD.cs`, escribí el método `public void MarcarNoDisponible(int id)`.
 Tiene que hacer un `UPDATE` que ponga `Disponible = 0` en la bicicleta con ese Id. Tomá como guía tu método `AgregarAlquiler`.
 
-**b)** En `CrearAlquiler`:
+**c)** En `CrearAlquiler`:
 
 1. Traé la bicicleta con `bd.ObtenerBicicleta(Id)`.
 2. **Si está disponible:** registrá el alquiler, marcala como no disponible y redirigí al Index.
