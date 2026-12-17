@@ -1,8 +1,6 @@
 # Taller de Programación 2 — Escuela ORT Sede Almagro
 ## TP Diciembre — Segunda instancia: Alquiler de bicicletas
 
-**Tiempo:** 1 hora · **Sin IA / sin Copilot**
-
 Hoy seguimos trabajando sobre **tu proyecto**. No empezamos de cero: tomamos lo que hiciste, arreglamos algunas cosas que impedían que funcionara y te dejamos marcado qué falta para terminarlo.
 
 ---
@@ -43,7 +41,13 @@ Además agregamos un poco de CSS para que el mensaje de error se vea en rojo.
 
 En el código vas a encontrar comentarios `===== PARTE X =====` que te marcan dónde escribir.
 
-**Antes de empezar:** corré tu script SQL y después **script cambios profe.sql**. Ejecutá el proyecto y fijate que se vean las bicicletas.
+**Antes de empezar:**
+
+1. Cloná este repositorio y trabajá sobre él (**no** sobre tu repo original, porque ahí no están los cambios):
+   **https://github.com/ijolodovsky/TP-Diciembre**
+   `git clone https://github.com/ijolodovsky/TP-Diciembre`
+2. Corré tu script SQL y después **script cambios profe.sql**.
+3. Ejecutá el proyecto y fijate que se vean las bicicletas.
 
 ### Parte 1 — Formulario de alquiler (Views/Home/Index.cshtml)
 
@@ -63,7 +67,7 @@ Completá el `<form>`. Tiene que tener:
 La consigna pide mostrar solo las bicicletas disponibles, verificar antes de guardar que la bicicleta esté disponible y, después de alquilarla, marcarla como no disponible.
 
 **a)** Hoy tu método `ObtenerBicicletas` trae **todas** las bicicletas, estén disponibles o no. Cambialo para que traiga solo las disponibles.
-Pista: no hace falta tocar el C#, alcanza con **agregarle algo a la query**. Acordate de que `Disponible` ahora es `BIT`: 1 = disponible, 0 = no disponible.
+Pista: no hace falta tocar el C#, alcanza con **agregarle algo a la query**. Acordate de que `Disponible` ahora es `BIT`.
 
 **b)** En `BD.cs`, escribí el método `public void MarcarNoDisponible(int id)`.
 Tiene que hacer un `UPDATE` que ponga `Disponible = 0` en la bicicleta con ese Id. Tomá como guía tu método `AgregarAlquiler`.
