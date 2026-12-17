@@ -16,7 +16,12 @@
             <div class="hero-texto">
                 <h1>Bicicletas Disponibles <span>elegi las mejores bicicletas!</span></h1>
 
-                <p>
+                @if (ViewBag.mensaje != null)
+                {
+                    <p class="mensaje-error">@ViewBag.mensaje</p>
+                }
+
+                <div>
                     @foreach (Bicicleta bicileta in ViewBag.lista)
            {
                 <p>@bicileta.Id</p>
@@ -28,13 +33,25 @@
 
 
            }
-                </p>
+                </div>
 
             
 
             <form action="@Url.Action("CrearAlquiler", "Home")"
               method="post">
 
+                @* ===== PARTE 1: completar el formulario =====
+                   Tiene que tener:
+                   - un input para el nombre del cliente
+                   - un select para elegir una de las bicicletas disponibles (usar ViewBag.lista)
+                   - un input para la cantidad de horas
+                   - un boton para enviar
+                   Ojo: los name de los inputs tienen que coincidir con los parametros de CrearAlquiler *@
 
+            </form>
 
+            </div>
+        </div>
+    </section>
 
+</div>

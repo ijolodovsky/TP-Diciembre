@@ -29,3 +29,17 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+.mensaje-error {
+  color: #b00020;
+  font-weight: bold;
+}
+
+.tabla {
+  border-collapse: collapse;
+}
+
+.tabla th,
+.tabla td {
+  border: 1px solid #999;
+  padding: 6px 12px;
+}

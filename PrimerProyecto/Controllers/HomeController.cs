@@ -26,14 +26,25 @@ public class HomeController : Controller
         return View();
     }
 
-    public IActionResult CrearAlquiler(string nombre, int Id, int cantHoras )
-
+    [HttpPost]
+    public IActionResult CrearAlquiler(string nombre, int Id, int cantHoras)
     {
-      BD bd = new BD();
-      bd.AgregarAlquiler(nombre, Id, cantHoras);
-      return View("Index");
+        BD bd = new BD();
+
+        // ===== PARTE 2 =====
+        // 1. Traer la bicicleta con bd.ObtenerBicicleta(Id)
+        // 2. Si esta disponible: registrar el alquiler y marcarla como no disponible
+        // 3. Si NO esta disponible: guardar un mensaje en ViewBag.mensaje,
+        //    volver a cargar ViewBag.lista y devolver View("Index")
+
+        bd.AgregarAlquiler(nombre, Id, cantHoras);
+        return RedirectToAction("Index");
     }
-         
+
+    // ===== PARTE 3: escribir la accion Alquileres() =====
+    // Tiene que traer los alquileres de la base, mandarlos a la vista
+    // en ViewBag.alquileres y devolver la vista Alquileres.cshtml (ya esta hecha)
+
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()
