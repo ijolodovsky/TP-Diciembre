@@ -45,7 +45,7 @@ private readonly string _connectionString =@"Server=localhost;Database=TpDiciemb
  // Tiene que hacer un UPDATE que ponga Disponible = 0 en la bicicleta con ese Id.
 
 
- // ===== PARTE 3: escribir el metodo ObtenerAlquileres() =====
+ // ===== OPCIONAL (si te sobra tiempo): escribir el metodo ObtenerAlquileres() =====
  // Tiene que devolver una List<Alquiler> con todos los alquileres de la tabla Alquiler.
 
 

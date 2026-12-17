@@ -54,7 +54,7 @@ En el código vas a encontrar comentarios `===== PARTE X =====` que te marcan d�
 Completá el `<form>`. Tiene que tener:
 
 - Un input de texto para el **nombre del cliente**.
-- Un **select** con las bicicletas disponibles. Armalo recorriendo `ViewBag.lista` con un `foreach`, igual que hiciste para el listado. Cada opción tiene que enviar el **Id** de la bicicleta y mostrar **marca y modelo**.
+- Un **select** con las bicicletas disponibles. Armalo recorriendo `ViewBag.lista`, igual que hiciste para el listado. Cada opción tiene que enviar el **Id** de la bicicleta y mostrar **marca y modelo**.
 - Un input numérico para la **cantidad de horas**.
 - Un botón para enviar.
 
@@ -80,7 +80,9 @@ Tiene que hacer un `UPDATE` que ponga `Disponible = 0` en la bicicleta con ese I
 
 ✅ **Para probarlo:** alquilá una bici. Tiene que desaparecer de la lista de disponibles.
 
-### Parte 3 — Consulta de alquileres (BD.cs + HomeController)
+### Si te sobra tiempo
+
+#### Opcional 1 — Consulta de alquileres (BD.cs + HomeController)
 
 **a)** En `BD.cs`, escribí el método `public List<Alquiler> ObtenerAlquileres()`.
 Tiene que traer todos los registros de la tabla `Alquiler`. Tomá como guía tu método `ObtenerBicicletas`.
@@ -93,7 +95,7 @@ Tiene que traer todos los registros de la tabla `Alquiler`. Tomá como guía tu 
 
 ✅ **Para probarlo:** entrá a "Alquileres" desde el menú y fijate que aparezcan los alquileres que registraste.
 
-### Si te sobra tiempo
+#### Opcional 2 — Listado más prolijo
 
 En el listado de bicicletas del Index hoy se muestran el Id y el valor de `Disponible`. La consigna pide mostrar **marca y modelo**. Dejalo más prolijo, por ejemplo con una lista o una tabla.
 
