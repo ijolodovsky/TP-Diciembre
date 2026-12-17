@@ -41,9 +41,6 @@ public class HomeController : Controller
         return RedirectToAction("Index");
     }
 
-    // ===== OPCIONAL (si te sobra tiempo): escribir la accion Alquileres() =====
-    // Tiene que traer los alquileres de la base, mandarlos a la vista
-    // en ViewBag.alquileres y devolver la vista Alquileres.cshtml (ya esta hecha)
 
 
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]

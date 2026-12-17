@@ -34,12 +34,3 @@ body {
   font-weight: bold;
 }
 
-.tabla {
-  border-collapse: collapse;
-}
-
-.tabla th,
-.tabla td {
-  border: 1px solid #999;
-  padding: 6px 12px;
-}

@@ -35,11 +35,7 @@ Agregamos un script nuevo, **script cambios profe.sql**, que tenés que correr *
 - Tu `<form>` quedó abierto y faltaban cerrar varios `div`, así que la vista **no compilaba**. Cerramos los tags y dejamos el form vacío para que lo completes vos.
 - Arriba del listado agregamos un lugar para mostrar `ViewBag.mensaje` (lo vas a usar en la Parte 2).
 
-### Cosas nuevas que te dejamos hechas
-
-- La vista **Views/Home/Alquileres.cshtml**, con la tabla de alquileres.
-- El link "Alquileres" en el menú.
-- Un poco de CSS para la tabla y el mensaje de error.
+Además agregamos un poco de CSS para que el mensaje de error se vea en rojo.
 
 ---
 
@@ -82,28 +78,4 @@ Tiene que hacer un `UPDATE` que ponga `Disponible = 0` en la bicicleta con ese I
 
 ### Si te sobra tiempo
 
-#### Opcional 1 — Consulta de alquileres (BD.cs + HomeController)
-
-**a)** En `BD.cs`, escribí el método `public List<Alquiler> ObtenerAlquileres()`.
-Tiene que traer todos los registros de la tabla `Alquiler`. Tomá como guía tu método `ObtenerBicicletas`.
-
-**b)** En `HomeController`, escribí la acción `Alquileres()`. Tiene que:
-
-- Traer los alquileres desde la BD.
-- Guardarlos en `ViewBag.alquileres`.
-- Devolver la vista. La vista ya está hecha.
-
-✅ **Para probarlo:** entrá a "Alquileres" desde el menú y fijate que aparezcan los alquileres que registraste.
-
-#### Opcional 2 — Listado más prolijo
-
 En el listado de bicicletas del Index hoy se muestran el Id y el valor de `Disponible`. La consigna pide mostrar **marca y modelo**. Dejalo más prolijo, por ejemplo con una lista o una tabla.
-
----
-
-## 3. Para charlar al final
-
-1. En tu proyecto, ¿qué hace el Controller, qué hace el Model y qué hace la View?
-2. ¿Por qué el formulario usa `method="post"`?
-3. ¿Para qué sirve la clave foránea `BicicletaId` en la tabla `Alquiler`?
-4. ¿Qué diferencia hay entre `return View("Index")` y `return RedirectToAction("Index")`?
